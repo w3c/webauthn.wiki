@@ -22,7 +22,7 @@ When a user scans a QR code or selects a linked device, but has no passkey on th
 
 <img src="images/no_passkeys_found_android.png" 
      alt="A no passkey found screen shown post scanning QR code" 
-     width="30%" 
+     width="40%" 
      style="display: block; margin: 0 auto;">
 
 ## Goals
