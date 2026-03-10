@@ -377,9 +377,7 @@ When creating a signing key pair, the `userVerification` argument of the parent 
 also sets the UV policy for the created signing key.
 The extension could have its own `userVerification` parameter
 to set the UV policy of the signing key independently from the UV requirement of the ceremony.
-
-Since signing keys can be created in both registration and authentication ceremonies,
-such a decoupling was judged not useful enough to be worth introducing an additional parameter
+Such a decoupling was judged not useful enough to be worth introducing an additional parameter
 and opportunities for confusing it with the parent `userVerification` parameter.
 
 The client-to-authenticator layer does have a separate `flags` parameter for the UP/UV policy of the signing key pair.
