@@ -3,9 +3,9 @@ Adem Derinel <<derinel@google.com>>
 
 Ken Buchanan <<kenrb@chromium.org>>
 
-Last updated: 05-Nov-2025
+Last updated: 18-03-2026
 
-_Most recent edit removed `immediate` as a `mediation` value, and added a new field called `uiMode`._
+_A recent edit removed `immediate` as a `mediation` value, and added a new field called `uiMode`._
 
 ## Summary
 
@@ -210,3 +210,17 @@ Setting the `signal` parameter on a request with immediate mode is invalid as si
 ## Similar systems
 
 Both Android and iOS APIs support immediately available credential calls for sign in. Android Credential Manager will respond with `NoCredentialException` similar to `NotAllowedError` DOMException when the sign in request prefers immediately available credentials but none are available.
+
+## Alternatives considered
+
+### Not resolving the promise when no credentials are present
+
+Conditional UI will not resolve the promise if there are no credentials available for display, and this mode might be better for privacy if it behaved similarly. In that case, this would represent a modification to Conditional UI that shows a modal dialog and does not depend on a form being present.
+
+It is possible that a separate mode with that behavior could be added, but it would not meet a primary use case this mode is intending to support, which is to support sign-in while remaining in the current web page context.
+
+### Hiding user credentials when cookies have been cleared
+
+One suggestion was that when a user clears browsing data in their client, it should be taken as a signal that they want to be anonymous to the websites they are visiting, unless they actively sign in again. In that case it would make sense to actively hide the existence of credentials, as is done in private browsing mode.
+
+However it is not clear that this is the most common reason for users to clear browsing data. Often this is a step taken by users when a web site is not behaving correctly. In that case a lower-friction passkey-based sign-in is beneficial as a way to help them get back to a good state.
