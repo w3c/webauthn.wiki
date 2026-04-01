@@ -1,4 +1,11 @@
-Welcome to the webauthn wiki!
+# WebAuthn Specification Wiki
 
-Please see our explainers listed in the sidebar to the right ->
+Welcome to the WebAuthn specification wiki!
 
+## Explainers
+
+| Explainer | WebAuthn Level | Notes |
+|-----------|----------------|-------|
+|           |                |       |
+|           |                |       |
+|           |                |       |
