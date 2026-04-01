@@ -1,3 +1,1 @@
-## Test
-
-* [Explainers](https://github.com/w3c/webauthn/tree/main/explainers)
+## [Explainers](https://github.com/w3c/webauthn/tree/main/explainers)
